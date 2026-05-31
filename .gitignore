@@ -1,0 +1,48 @@
+# ROS 2 / colcon workspace
+build/
+install/
+log/
+ur5e_ws/build/
+ur5e_ws/install/
+ur5e_ws/log/
+
+# Generated URDF
+ur5e_full.urdf
+**/ur5e_full.urdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local / temp
+*.log
+*.bak
+/tmp/
